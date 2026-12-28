@@ -1147,5 +1147,388 @@
    "q": "The Jägermeister label shows a stag. What's glowing between its antlers?",
    "a": "A cross"
   }
+ },
+ "quick-draw-2026": {
+  "final": {
+   "a": "Q",
+   "category": "The Alphabet",
+   "q": "Only one letter of the alphabet doesn't appear in the name of any U.S. state. Which one?"
+  },
+  "order": 4,
+  "rounds": [
+   {
+    "categories": [
+     {
+      "clues": [
+       {
+        "a": "Claustrophobia",
+        "q": "Starting with C: the fear of tight spaces.",
+        "value": 200
+       },
+       {
+        "a": "Coincidence",
+        "q": "Starting with C: two things happening at the same time by pure chance.",
+        "value": 400
+       },
+       {
+        "a": "Chlorophyll",
+        "q": "Starting with C: the stuff that makes plants green.",
+        "value": 600
+       },
+       {
+        "a": "Conformity (or conforming)",
+        "q": "Starting with C: going along with what everyone else does just to fit in.",
+        "value": 800
+       },
+       {
+        "a": "Cartographer",
+        "q": "Starting with C: a person who makes maps.",
+        "value": 1000
+       }
+      ],
+      "name": "Starts With C"
+     },
+     {
+      "clues": [
+       {
+        "a": "21",
+        "q": "How many dots are on a standard six-sided die, total?",
+        "value": 200
+       },
+       {
+        "a": "64",
+        "q": "How many squares are on a chessboard?",
+        "value": 400
+       },
+       {
+        "a": "3",
+        "q": "How many hearts does an octopus have?",
+        "value": 600
+       },
+       {
+        "a": "88",
+        "q": "How many keys are on a standard piano?",
+        "value": 800
+       },
+       {
+        "a": "206",
+        "q": "How many bones are in the adult human body? (closest wins)",
+        "value": 1000
+       }
+      ],
+      "name": "How Many?"
+     },
+     {
+      "clues": [
+       {
+        "a": "Alaska",
+        "q": "Which U.S. state has the longest coastline?",
+        "value": 200
+       },
+       {
+        "a": "Portuguese",
+        "q": "What's the official language of Brazil?",
+        "value": 400
+       },
+       {
+        "a": "Africa",
+        "q": "Which is the only continent that sits in all four hemispheres?",
+        "value": 600
+       },
+       {
+        "a": "Vatican City",
+        "q": "What's the smallest country in the world?",
+        "value": 800
+       },
+       {
+        "a": "Canberra (not Sydney!)",
+        "q": "What's the capital of Australia?",
+        "value": 1000
+       }
+      ],
+      "name": "Around the World"
+     },
+     {
+      "clues": [
+       {
+        "a": "“…before they hatch”",
+        "q": "“Don't count your chickens…”",
+        "value": 200
+       },
+       {
+        "a": "“…the heart grow fonder”",
+        "q": "“Absence makes…”",
+        "value": 400
+       },
+       {
+        "a": "“…gathers no moss”",
+        "q": "“A rolling stone…”",
+        "value": 600
+       },
+       {
+        "a": "“…shouldn't throw stones”",
+        "q": "“People who live in glass houses…”",
+        "value": 800
+       },
+       {
+        "a": "“…invention”",
+        "q": "“Necessity is the mother of…”",
+        "value": 1000
+       }
+      ],
+      "name": "Finish the Phrase"
+     },
+     {
+      "clues": [
+       {
+        "a": "A plum",
+        "q": "What fruit is a prune before it's a prune?",
+        "value": 200
+       },
+       {
+        "a": "Chickpeas (garbanzo beans)",
+        "q": "What's the main ingredient in hummus?",
+        "value": 400
+       },
+       {
+        "a": "Soybeans (soy milk)",
+        "q": "What is tofu made from?",
+        "value": 600
+       },
+       {
+        "a": "Saffron",
+        "q": "What's the most expensive spice in the world by weight?",
+        "value": 800
+       },
+       {
+        "a": "Almonds",
+        "q": "What nut is marzipan made from?",
+        "value": 1000
+       }
+      ],
+      "name": "Food Court"
+     },
+     {
+      "clues": [
+       {
+        "a": "A brain",
+        "q": "In “The Wizard of Oz,” what does the Scarecrow want?",
+        "value": 200
+       },
+       {
+        "a": "A clownfish",
+        "q": "What kind of fish is Nemo?",
+        "value": 400
+       },
+       {
+        "a": "Red",
+        "q": "In “The Matrix,” what color pill does Neo take?",
+        "value": 600
+       },
+       {
+        "a": "Wilson",
+        "q": "What's the name of Tom Hanks' volleyball in “Cast Away”?",
+        "value": 800
+       },
+       {
+        "a": "Reese's Pieces",
+        "q": "What candy does Elliott use to lure E.T. into the house?",
+        "value": 1000
+       }
+      ],
+      "name": "Movie Night"
+     }
+    ],
+    "name": "Round One"
+   },
+   {
+    "categories": [
+     {
+      "clues": [
+       {
+        "a": "Sarcasm",
+        "q": "Starting with S: saying the opposite of what you mean to be funny or rude.",
+        "value": 400
+       },
+       {
+        "a": "Synonym",
+        "q": "Starting with S: a word that means the same thing as another word.",
+        "value": 800
+       },
+       {
+        "a": "Sabotage",
+        "q": "Starting with S: secretly wrecking something on purpose so it fails.",
+        "value": 1200
+       },
+       {
+        "a": "Superstition (or superstitious)",
+        "q": "Starting with S: believing black cats and broken mirrors bring bad luck.",
+        "value": 1600
+       },
+       {
+        "a": "Serendipity",
+        "q": "Starting with S: finding something great by pure happy accident.",
+        "value": 2000
+       }
+      ],
+      "name": "Starts With S"
+     },
+     {
+      "clues": [
+       {
+        "a": "A meteorologist",
+        "q": "What do you call a scientist who studies the weather?",
+        "value": 400
+       },
+       {
+        "a": "A kid",
+        "q": "What do you call a baby goat?",
+        "value": 800
+       },
+       {
+        "a": "A murder",
+        "q": "What do you call a group of crows?",
+        "value": 1200
+       },
+       {
+        "a": "A palindrome",
+        "q": "What do you call a word that's spelled the same forward and backward?",
+        "value": 1600
+       },
+       {
+        "a": "An aglet",
+        "q": "What do you call the little plastic tip on a shoelace?",
+        "value": 2000
+       }
+      ],
+      "name": "What Do You Call…"
+     },
+     {
+      "clues": [
+       {
+        "a": "Vitamin D",
+        "q": "Which vitamin does your body make from sunlight?",
+        "value": 400
+       },
+       {
+        "a": "Your knee (it's the kneecap)",
+        "q": "Where in your body would you find your patella?",
+        "value": 800
+       },
+       {
+        "a": "The pancreas",
+        "q": "Which organ makes insulin?",
+        "value": 1200
+       },
+       {
+        "a": "The ear (the stapes)",
+        "q": "Which body part has the smallest bone in the human body?",
+        "value": 1600
+       },
+       {
+        "a": "Tooth enamel",
+        "q": "What's the hardest substance in the human body?",
+        "value": 2000
+       }
+      ],
+      "name": "Body Parts"
+     },
+     {
+      "clues": [
+       {
+        "a": "Audi",
+        "q": "Which car brand's logo is four linked rings?",
+        "value": 400
+       },
+       {
+        "a": "Amazon",
+        "q": "Which giant company started out in 1995 just selling books online?",
+        "value": 800
+       },
+       {
+        "a": "L'Oréal",
+        "q": "Which beauty brand's slogan is “Because you're worth it”?",
+        "value": 1200
+       },
+       {
+        "a": "Nike",
+        "q": "Which shoe brand is named after the Greek goddess of victory?",
+        "value": 1600
+       },
+       {
+        "a": "Bavaria (Bayerische Motoren Werke)",
+        "q": "What place does the B in BMW stand for?",
+        "value": 2000
+       }
+      ],
+      "name": "Name That Brand"
+     },
+     {
+      "clues": [
+       {
+        "a": "Carbon dioxide (CO2)",
+        "q": "What gas do plants take in from the air to make food?",
+        "value": 400
+       },
+       {
+        "a": "Iron",
+        "q": "On the periodic table, which element is Fe?",
+        "value": 800
+       },
+       {
+        "a": "Buzz Aldrin",
+        "q": "Who was the second person to walk on the moon?",
+        "value": 1200
+       },
+       {
+        "a": "The hypotenuse",
+        "q": "What's the longest side of a right triangle called?",
+        "value": 1600
+       },
+       {
+        "a": "1912",
+        "q": "What year did the Titanic sink? (closest wins)",
+        "value": 2000
+       }
+      ],
+      "name": "Back to School"
+     },
+     {
+      "clues": [
+       {
+        "a": "Leonardo, Michelangelo, Donatello and Raphael",
+        "q": "Name the four Teenage Mutant Ninja Turtles.",
+        "value": 400
+       },
+       {
+        "a": "Alabama, Alaska, Arizona and Arkansas",
+        "q": "Name the four U.S. states that start with A.",
+        "value": 800
+       },
+       {
+        "a": "Blue, yellow, black, green and red",
+        "q": "Name the five colors of the Olympic rings.",
+        "value": 1200
+       },
+       {
+        "a": "Huron, Ontario, Michigan, Erie and Superior (HOMES)",
+        "q": "Name all five Great Lakes.",
+        "value": 1600
+       },
+       {
+        "a": "Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy and Dopey",
+        "q": "Name all seven dwarfs.",
+        "value": 2000
+       }
+      ],
+      "name": "Name Them All"
+     }
+    ],
+    "name": "Double Round"
+   }
+  ],
+  "subtitle": "General knowledge. Fastest answer wins",
+  "theme": "classic",
+  "title": "Quick Draw Trivia"
  }
 }

@@ -18,6 +18,21 @@
     --accent:#efa94a; --accent-ink:#2b1806; --text:#fbf1e2; --muted:#cfb39a; --good:#9cc76f; --bad:#e2694a;
     --glow:rgba(239,169,74,.25);
   }
+  body[data-theme="classic"]{
+    --bg:#0a1230; --bg2:#142257; --tile:#1a2f80; --tile-hi:#2641a8; --line:rgba(255,255,255,.1);
+    --accent:#ffc93c; --accent-ink:#241a00; --text:#f5f7ff; --muted:#aab6dd; --good:#5fd394; --bad:#ff6b6b;
+    --glow:rgba(255,201,60,.25);
+  }
+  body[data-theme="desert"]{
+    --bg:#3a1530; --bg2:#b0482f; --tile:#8f3a24; --tile-hi:#b04c2c; --line:rgba(255,220,170,.18);
+    --accent:#ffd27a; --accent-ink:#3a1808; --text:#fff4e3; --muted:#f0c9a8; --good:#8fd1a0; --bad:#ff7a66;
+    --glow:rgba(255,190,100,.3);
+    background:linear-gradient(180deg,#2b1238 0%,#6d2440 45%,#c2562f 82%,#e58a45 100%) fixed;
+  }
+  body[data-theme="desert"]::before{
+    content:"";position:fixed;left:0;right:0;bottom:0;height:55vh;pointer-events:none;z-index:-1;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 420' preserveAspectRatio='xMidYMax slice'><circle cx='800' cy='300' r='150' fill='%23ffb35c' opacity='.55'/><path fill='%23803a4a' d='M0 420V250L150 250L190 190H400L450 260L640 300L900 270L980 180H1040L1050 150H1190L1200 180H1260L1330 270L1600 230V420Z'/><path fill='%23331326' d='M0 420V350Q300 310 640 345T1240 335T1600 345V420Z'/><g fill='%23331326'><path transform='translate(130 350) scale(1.5)' d='M-9 0V-120a9 9 0 0 1 18 0V-55H22V-88a7 7 0 0 1 14 0V-48q0 9 -9 9H9V0ZM-9 -40H-27q-9 0 -9 -9V-80a7 7 0 0 1 14 0V-56H-9Z'/><path transform='translate(330 345) scale(0.8)' d='M-9 0V-120a9 9 0 0 1 18 0V-55H22V-88a7 7 0 0 1 14 0V-48q0 9 -9 9H9V0ZM-9 -40H-27q-9 0 -9 -9V-80a7 7 0 0 1 14 0V-56H-9Z'/><path transform='translate(1300 350) scale(0.9)' d='M-9 0V-120a9 9 0 0 1 18 0V-55H22V-88a7 7 0 0 1 14 0V-48q0 9 -9 9H9V0ZM-9 -40H-27q-9 0 -9 -9V-80a7 7 0 0 1 14 0V-56H-9Z'/><path transform='translate(1490 355) scale(1.7)' d='M-9 0V-120a9 9 0 0 1 18 0V-55H22V-88a7 7 0 0 1 14 0V-48q0 9 -9 9H9V0ZM-9 -40H-27q-9 0 -9 -9V-80a7 7 0 0 1 14 0V-56H-9Z'/></g></svg>") center bottom/cover no-repeat;
+  }
   body[data-theme="geekbar"]{
     --bg:#07040d; --bg2:#2a0a3d; --tile:#1a0f2e; --tile-hi:#2b1650; --line:rgba(0,240,255,.18);
     --accent:#ff2bd6; --accent-ink:#1a0014; --text:#f5f0ff; --muted:#b9a6e0; --good:#39ff9c; --bad:#ff4d6d;
@@ -230,7 +245,7 @@
   let route = {view:'home'};
   let keyHandler = null;
 
-  function setTheme(t){ document.body.dataset.theme = (t === 'thanksgiving' || t === 'geekbar') ? t : 'christmas'; }
+  function setTheme(t){ document.body.dataset.theme = (t === 'thanksgiving' || t === 'geekbar' || t === 'classic' || t === 'desert') ? t : 'christmas'; }
 
   function stateKey(id){ return 'trivia_state_' + id; }
 
@@ -304,7 +319,7 @@
       const saved = store.get(stateKey(id));
       const nQ = (g.rounds||[]).reduce((s,r)=>s+r.categories.reduce((t,c)=>t+c.clues.length,0),0) + (g.final ? 1 : 0);
       grid.append(h('div',{class:'card'},
-        h('span',{class:'pill',style:'align-self:flex-start'}, g.theme === 'thanksgiving' ? 'Thanksgiving' : g.theme === 'geekbar' ? 'After Dark' : 'Christmas'),
+        h('span',{class:'pill',style:'align-self:flex-start'}, g.theme === 'thanksgiving' ? 'Thanksgiving' : g.theme === 'geekbar' ? 'After Dark' : g.theme === 'classic' ? 'General Knowledge' : g.theme === 'desert' ? 'Family Edition' : 'Christmas'),
         h('h3',null,g.title || 'Untitled game'),
         g.subtitle ? h('div',{class:'muted'},g.subtitle) : null,
         h('div',{class:'meta'}, `${(g.rounds||[]).length} rounds · ${nQ} questions` + (saved ? ' · game in progress' : '')),
