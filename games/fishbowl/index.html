@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fishbowl: Score Counter and Timer</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{height:100vh;height:100dvh;display:flex;font-family:system-ui,sans-serif;color:#fff;background:#111}
+.team{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:3vh 2vw}
+.team:nth-of-type(1){background:#17456b}
+.team:nth-of-type(2){background:#9c3a22}
+input,textarea{width:100%;background:none;border:0;border-radius:12px;color:#fff;text-align:center;font-family:inherit;font-weight:700}
+input:hover,textarea:hover{background:#ffffff1a}
+input:focus,textarea:focus{outline:4px solid #fff;background:#ffffff1a}
+.name{font-size:min(var(--fit,5vw),11vh);padding:1vh 0}
+.score{font-size:min(var(--fit,22vw),34vh);line-height:1;font-variant-numeric:tabular-nums}
+.players{height:25vh;resize:none;overflow:auto;font-weight:600;line-height:1.25;padding:.5vh 0;scrollbar-width:none}
+.players::placeholder{color:#fffc}
+.row{display:flex;gap:2vw}
+.timer{width:26vw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4vh;padding:3vh 1.5vw}
+.time{font-size:min(9vw,24vh);line-height:1.2;font-variant-numeric:tabular-nums}
+.timer button{width:100%;height:13vh;font-size:min(3vw,6vh)}
+.timer{position:relative}
+.timer .newgame{position:absolute;bottom:3vh;left:50%;translate:-50% 0;width:auto;height:auto;padding:10px 16px;border-radius:8px;font-size:max(13px,min(1.2vw,2.4vh));white-space:nowrap}
+#cover{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4vh 4vw;background:linear-gradient(90deg,#17456b 50%,#9c3a22 50%)}
+#cover[hidden]{display:none}
+#cover svg{overflow:visible;height:34vh;max-width:80vw}
+#cover h1{font-size:min(13vw,22vh);line-height:1;letter-spacing:-.03em;margin-top:2vh}
+#cover p{font-size:min(3.6vw,5vh);font-weight:600;margin:2vh 0 5vh}
+#cover a{background:#fff;color:#111;text-decoration:none;font-weight:700;font-size:min(5vw,5vh);padding:2.2vh 5vh;border-radius:16px}
+#cover a:focus-visible{outline:4px solid #ffd84d}
+.timer .newgame.sure{background:#d92d20;color:#fff}
+.timer.done{background:#e0b000}
+.timer.done .time{color:#111}
+.timer.done .minus{background:#0003;color:#111}
+button{font:700 min(6vw,10vh)/1 system-ui,sans-serif;width:min(16vw,30vh);height:16vh;border:0;border-radius:16px;cursor:pointer;background:#fff;color:#111}
+button.minus{background:#ffffff33;color:#fff}
+button:active{transform:scale(.95)}
+button:focus-visible{outline:4px solid #ffd84d}
+</style>
+</head>
+<body>
+<main id="cover">
+  <svg viewBox="0 0 240 200" aria-hidden="true">
+    <g fill="#fff" stroke="#111" stroke-width="3">
+      <rect x="84" y="8" width="46" height="28" rx="3" transform="rotate(-16 107 22)"/>
+      <rect x="128" y="2" width="46" height="28" rx="3" transform="rotate(14 151 16)"/>
+      <rect x="62" y="124" width="52" height="30" rx="3" transform="rotate(-12 88 139)"/>
+      <rect x="126" y="122" width="52" height="30" rx="3" transform="rotate(15 152 137)"/>
+      <rect x="92" y="142" width="54" height="30" rx="3" transform="rotate(4 119 157)"/>
+      <rect x="96" y="104" width="50" height="30" rx="3" transform="rotate(-5 121 119)"/>
+    </g>
+    <path d="M70 52C24 82 24 152 72 188H168C216 152 216 82 170 52Z" fill="#ffffff2e" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M60 52H180" stroke="#fff" stroke-width="11" stroke-linecap="round"/>
+  </svg>
+  <h1>Fishbowl</h1>
+  <p>All-purpose game score counter and timer</p>
+  <a href="#play">Start game</a>
+</main>
+<section class="team">
+  <input class="name" aria-label="Team 1 name" maxlength="20" autocomplete="off" spellcheck="false">
+  <textarea class="players" aria-label="Team 1 members" placeholder="Team 1 members" spellcheck="false"></textarea>
+  <input class="score" aria-label="Team 1 score" inputmode="numeric" maxlength="3" autocomplete="off">
+  <div class="row"><button class="minus" aria-label="Team 1 minus one">−</button><button class="plus" aria-label="Team 1 plus one">+</button></div>
+</section>
+<div class="timer">
+  <input class="time" aria-label="Timer, click to edit" maxlength="5" autocomplete="off">
+  <button class="go">Start</button>
+  <button class="minus reset">Reset timer</button>
+  <button class="minus newgame">Reset game</button>
+</div>
+<section class="team">
+  <input class="name" aria-label="Team 2 name" maxlength="20" autocomplete="off" spellcheck="false">
+  <textarea class="players" aria-label="Team 2 members" placeholder="Team 2 members" spellcheck="false"></textarea>
+  <input class="score" aria-label="Team 2 score" inputmode="numeric" maxlength="3" autocomplete="off">
+  <div class="row"><button class="minus" aria-label="Team 2 minus one">−</button><button class="plus" aria-label="Team 2 plus one">+</button></div>
+</section>
+<script>
+const KEY='fishbowl';
+let state=[{name:'Team 1',score:0},{name:'Team 2',score:0}];
+try{const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s)&&s.length===2)state=s}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+const resets=[];
+document.querySelectorAll('.team').forEach((el,i)=>{
+  const t=state[i],name=el.querySelector('.name'),score=el.querySelector('.score'),players=el.querySelector('.players');
+  const fitPlayers=()=>{let z=Math.min(innerWidth*.03,innerHeight*.055);do{players.style.fontSize=z+'px';z-=1}while(z>11&&players.scrollHeight>players.clientHeight)};
+  players.value=t.players||'';
+  players.oninput=()=>{t.players=players.value;fitPlayers();save()};
+  addEventListener('resize',fitPlayers);fitPlayers();
+  const fit=()=>{name.style.setProperty('--fit',Math.min(5,32/(Math.max(1,name.value.length)*.62))+'vw');score.style.setProperty('--fit',Math.min(22,32/(Math.max(1,score.value.length)*.66))+'vw')};
+  const draw=()=>{name.value=t.name;score.value=t.score;fit()};
+  const add=n=>{t.score=Math.max(0,t.score+n);draw();save()};
+  el.querySelector('.plus').onclick=()=>add(1);
+  el.querySelector('.minus').onclick=()=>add(-1);
+  name.oninput=()=>{t.name=name.value;fit();save()};
+  name.onblur=()=>{t.name=name.value.trim()||'Team '+(i+1);draw();save()};
+  score.onfocus=()=>score.select();
+  score.oninput=()=>{t.score=parseInt(score.value.replace(/\D/g,''),10)||0;fit();save()};
+  score.onblur=draw;
+  [name,score].forEach(x=>x.onkeydown=e=>{if(e.key==='Enter')x.blur()});
+  resets.push(()=>{t.name='Team '+(i+1);t.score=0;t.players=players.value='';fitPlayers();draw()});
+  draw();
+});
+
+const box=document.querySelector('.timer'),time=box.querySelector('.time'),go=box.querySelector('.go');
+let full=60,left=60,end=0,tick=null,audio;
+try{full=left=+localStorage.getItem(KEY+'-time')||60}catch(e){}
+const show=()=>{const n=Math.ceil(left);time.value=Math.floor(n/60)+':'+String(n%60).padStart(2,'0');go.textContent=tick?'Pause':'Start';box.classList.toggle('done',left<=0)};
+const stop=()=>{if(tick){clearInterval(tick);tick=null;left=Math.max(0,(end-Date.now())/1000)}};
+const beep=()=>{if(!audio)return;[0,.35,.7].forEach(d=>{const o=audio.createOscillator(),g=audio.createGain();o.frequency.value=880;g.gain.value=.4;o.connect(g).connect(audio.destination);o.start(audio.currentTime+d);o.stop(audio.currentTime+d+.22)})};
+go.onclick=()=>{
+  if(tick){stop();show();return}
+  try{audio=audio||new AudioContext();audio.resume()}catch(e){}
+  if(left<=0)left=full;
+  end=Date.now()+left*1000;
+  tick=setInterval(()=>{left=Math.max(0,(end-Date.now())/1000);if(left<=0){stop();beep()}show()},100);
+  show();
+};
+box.querySelector('.reset').onclick=()=>{stop();left=full;show()};
+const ng=box.querySelector('.newgame');let sure=null;
+const calm=()=>{clearTimeout(sure);sure=null;ng.textContent='Reset game';ng.classList.remove('sure')};
+ng.onblur=calm;
+ng.onclick=()=>{
+  if(!sure){ng.textContent='Tap to confirm';ng.classList.add('sure');sure=setTimeout(calm,4000);return}
+  calm();resets.forEach(f=>f());save();stop();full=left=60;try{localStorage.removeItem(KEY+'-time')}catch(e){}show();
+};
+let before='';
+time.onfocus=()=>{stop();show();before=time.value;time.select()};
+time.onkeydown=e=>{if(e.key==='Enter')time.blur()};
+time.onblur=()=>{
+  if(time.value!==before){
+    const m=time.value.trim().match(/^(?:(\d{1,2}):)?(\d{1,3})$/),n=m?(+m[1]||0)*60+ +m[2]:0;
+    if(n>0){full=left=n;try{localStorage.setItem(KEY+'-time',n)}catch(e){}}
+  }
+  show();
+};
+show();
+const cover=document.getElementById('cover');
+const route=()=>{const on=location.hash!=='#play';cover.hidden=!on;document.querySelectorAll('.team,.timer').forEach(x=>x.inert=on)};
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>

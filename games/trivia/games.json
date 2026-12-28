@@ -1,0 +1,1151 @@
+{
+ "thanksgiving-2026": {
+  "title": "Thanksgiving Trivia",
+  "subtitle": "Thanksgiving 2026",
+  "theme": "thanksgiving",
+  "order": 1,
+  "rounds": [
+   {
+    "name": "Round One",
+    "categories": [
+     {
+      "name": "Pilgrim Progress",
+      "clues": [
+       {
+        "value": 200,
+        "q": "What was the name of the ship that carried the Pilgrims to America?",
+        "a": "The Mayflower"
+       },
+       {
+        "value": 400,
+        "q": "In what year did the Mayflower arrive at Plymouth?",
+        "a": "1620"
+       },
+       {
+        "value": 600,
+        "q": "Which president made Thanksgiving a national holiday in 1863?",
+        "a": "Abraham Lincoln"
+       },
+       {
+        "value": 800,
+        "q": "This Patuxet man, who spoke English, taught the Pilgrims how to plant corn. Who was he?",
+        "a": "Squanto (Tisquantum)"
+       },
+       {
+        "value": 1000,
+        "q": "Which Native American people shared the famous 1621 harvest feast with the Pilgrims?",
+        "a": "The Wampanoag"
+       }
+      ]
+     },
+     {
+      "name": "Turkey Talk",
+      "clues": [
+       {
+        "value": 200,
+        "q": "What do you call a male turkey?",
+        "a": "A tom (or gobbler)"
+       },
+       {
+        "value": 400,
+        "q": "What do you call a baby turkey?",
+        "a": "A poult"
+       },
+       {
+        "value": 600,
+        "q": "What's the official name for a group of turkeys?",
+        "a": "A rafter (“flock” doesn’t count)"
+       },
+       {
+        "value": 800,
+        "q": "What's the name of the fleshy flap that hangs down over a turkey's beak?",
+        "a": "The snood"
+       },
+       {
+        "value": 1000,
+        "q": "Which Founding Father wrote that the turkey was a “much more respectable bird” than the bald eagle?",
+        "a": "Benjamin Franklin"
+       }
+      ]
+     },
+     {
+      "name": "Parade & Pigskin",
+      "clues": [
+       {
+        "value": 200,
+        "q": "Which NFL team has hosted a game on nearly every Thanksgiving since 1934?",
+        "a": "The Detroit Lions (no games 1939–1944, during World War II)"
+       },
+       {
+        "value": 400,
+        "q": "Which character has appeared as a balloon in the Macy's parade more times than any other?",
+        "a": "Snoopy"
+       },
+       {
+        "value": 600,
+        "q": "In what decade did the Macy's Thanksgiving Day Parade begin?",
+        "a": "The 1920s (first parade in 1924)"
+       },
+       {
+        "value": 800,
+        "q": "Starting in 1989, broadcaster John Madden began handing the star of the Thanksgiving game what unusual award?",
+        "a": "A turkey leg"
+       },
+       {
+        "value": 1000,
+        "q": "Before the giant balloons, the first Macy's parades featured live animals borrowed from where?",
+        "a": "The Central Park Zoo (bears, elephants, camels and monkeys)"
+       }
+      ]
+     },
+     {
+      "name": "Holiday Movie Night",
+      "clues": [
+       {
+        "value": 200,
+        "q": "In “National Lampoon's Christmas Vacation,” what's the family's last name?",
+        "a": "The Griswolds"
+       },
+       {
+        "value": 400,
+        "q": "In “Elf,” what does Buddy's real dad, Walter Hobbs, do for a living?",
+        "a": "He publishes children's books"
+       },
+       {
+        "value": 600,
+        "q": "In “A Christmas Story,” what is the “major award” that Ralphie's dad wins?",
+        "a": "A leg lamp"
+       },
+       {
+        "value": 800,
+        "q": "In “Home Alone,” what's the name of the old gangster movie Kevin plays to scare off the pizza guy?",
+        "a": "“Angels with Filthy Souls”"
+       },
+       {
+        "value": 1000,
+        "q": "In “Jingle All the Way,” what sold-out action figure is Arnold Schwarzenegger desperate to buy?",
+        "a": "Turbo-Man"
+       }
+      ]
+     },
+     {
+      "name": "Pie & Sides",
+      "clues": [
+       {
+        "value": 200,
+        "q": "Pumpkin pie spice is usually cinnamon, ginger, nutmeg, and one more spice. Name it.",
+        "a": "Cloves (allspice also accepted)"
+       },
+       {
+        "value": 400,
+        "q": "About 85% of America's canned pumpkin comes from one brand. Which one?",
+        "a": "Libby's"
+       },
+       {
+        "value": 600,
+        "q": "Green bean casserole is traditionally topped with what crunchy ingredient?",
+        "a": "French fried onions"
+       },
+       {
+        "value": 800,
+        "q": "Which U.S. state grows more than half of the country's sweet potatoes?",
+        "a": "North Carolina"
+       },
+       {
+        "value": 1000,
+        "q": "Which U.S. state grows the most cranberries?",
+        "a": "Wisconsin"
+       }
+      ]
+     },
+     {
+      "name": "Who Sings It?",
+      "clues": [
+       {
+        "value": 200,
+        "q": "Which former Beatle released “Happy Xmas (War Is Over)” with his wife?",
+        "a": "John Lennon (with Yoko Ono)"
+       },
+       {
+        "value": 400,
+        "q": "Which “American Idol” winner sings the 2013 holiday hit “Underneath the Tree”?",
+        "a": "Kelly Clarkson"
+       },
+       {
+        "value": 600,
+        "q": "Who wrote and sang “Feliz Navidad”?",
+        "a": "José Feliciano"
+       },
+       {
+        "value": 800,
+        "q": "Which singing cowboy made “Rudolph the Red-Nosed Reindeer” a hit in 1949?",
+        "a": "Gene Autry"
+       },
+       {
+        "value": 1000,
+        "q": "“Jingle Bells” was first published in 1857 under a different title. What was it?",
+        "a": "“One Horse Open Sleigh”"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Double Round",
+    "categories": [
+     {
+      "name": "Thanksgiving Then & Now",
+      "clues": [
+       {
+        "value": 400,
+        "q": "What was the name of the colony the Pilgrims founded in Massachusetts?",
+        "a": "Plymouth Colony"
+       },
+       {
+        "value": 800,
+        "q": "Which president moved Thanksgiving a week earlier in 1939, a change people nicknamed “Franksgiving”?",
+        "a": "Franklin D. Roosevelt"
+       },
+       {
+        "value": 1200,
+        "q": "About how many days did the 1621 harvest celebration last?",
+        "a": "Three days"
+       },
+       {
+        "value": 1600,
+        "q": "Which country celebrates its Thanksgiving on the second Monday in October?",
+        "a": "Canada"
+       },
+       {
+        "value": 2000,
+        "q": "Turkey, venison, or pumpkin pie: which was almost certainly NOT served at the 1621 feast?",
+        "a": "Pumpkin pie (no ovens or sugar for pie crust; the Wampanoag brought deer)"
+       }
+      ]
+     },
+     {
+      "name": "Kitchen Science",
+      "clues": [
+       {
+        "value": 400,
+        "q": "What do you call the bread mixture that's cooked inside the turkey?",
+        "a": "Stuffing (cooked in a separate dish, it's often called dressing)"
+       },
+       {
+        "value": 800,
+        "q": "Which amino acid in turkey gets blamed for the after-dinner nap?",
+        "a": "Tryptophan"
+       },
+       {
+        "value": 1200,
+        "q": "What gas, made by yeast, makes dinner rolls rise?",
+        "a": "Carbon dioxide"
+       },
+       {
+        "value": 1600,
+        "q": "What's the name of the chemical reaction that browns turkey skin and toasts bread?",
+        "a": "The Maillard reaction"
+       },
+       {
+        "value": 2000,
+        "q": "What's the scientific name for the wishbone?",
+        "a": "The furcula"
+       }
+      ]
+     },
+     {
+      "name": "Animated Classics",
+      "clues": [
+       {
+        "value": 400,
+        "q": "In the original 1966 “How the Grinch Stole Christmas!”, what's the name of the Grinch's dog?",
+        "a": "Max"
+       },
+       {
+        "value": 800,
+        "q": "In the 1964 “Rudolph” special, what's the name of the island where unwanted toys live?",
+        "a": "The Island of Misfit Toys"
+       },
+       {
+        "value": 1200,
+        "q": "Name two foods on the menu at “A Charlie Brown Thanksgiving.”",
+        "a": "Buttered toast, popcorn, pretzel sticks, jelly beans & ice cream/sundaes"
+       },
+       {
+        "value": 1600,
+        "q": "In “The Year Without a Santa Claus,” what are the names of the two feuding weather brothers?",
+        "a": "Heat Miser and Snow Miser"
+       },
+       {
+        "value": 2000,
+        "q": "In “Frosty the Snowman” (1969), what's the name of the magician who wants his hat back?",
+        "a": "Professor Hinkle"
+       }
+      ]
+     },
+     {
+      "name": "Count It Up",
+      "clues": [
+       {
+        "value": 400,
+        "q": "How many ghosts visit Scrooge in “A Christmas Carol”?",
+        "a": "Four: Jacob Marley (the ghost in chains who warns him), plus the Ghosts of Christmas Past, Present, and Yet to Come"
+       },
+       {
+        "value": 800,
+        "q": "What's the latest date in November that Thanksgiving can fall on?",
+        "a": "November 28"
+       },
+       {
+        "value": 1200,
+        "q": "About how many passengers sailed on the Mayflower?",
+        "a": "About 100 (102 passengers)"
+       },
+       {
+        "value": 1600,
+        "q": "In what year did a president first officially “pardon” a turkey? ",
+        "a": "1989"
+       },
+       {
+        "value": 2000,
+        "q": "About how many turkeys do Americans eat on Thanksgiving? ",
+        "a": "About 46 million"
+       }
+      ]
+     },
+     {
+      "name": "Christmas Countdown",
+      "clues": [
+       {
+        "value": 400,
+        "q": "What do people hang by the fireplace for Santa to fill?",
+        "a": "Stockings"
+       },
+       {
+        "value": 800,
+        "q": "Which plant are you supposed to kiss under at Christmas?",
+        "a": "Mistletoe"
+       },
+       {
+        "value": 1200,
+        "q": "In which country did the tradition of decorating a Christmas tree begin?",
+        "a": "Germany"
+       },
+       {
+        "value": 1600,
+        "q": "What do people in Britain call December 26th?",
+        "a": "Boxing Day"
+       },
+       {
+        "value": 2000,
+        "q": "NORAD started tracking Santa in 1955 because a newspaper ad for which store misprinted its phone number?",
+        "a": "Sears"
+       }
+      ]
+     },
+     {
+      "name": "Fall Into It",
+      "clues": [
+       {
+        "value": 400,
+        "q": "Which tree's leaf is on Canada's flag?",
+        "a": "The maple"
+       },
+       {
+        "value": 800,
+        "q": "Leaves turn yellow and orange in fall when which green pigment breaks down?",
+        "a": "Chlorophyll"
+       },
+       {
+        "value": 1200,
+        "q": "The day in fall when day and night are about equal length is called the what?",
+        "a": "The autumnal equinox"
+       },
+       {
+        "value": 1600,
+        "q": "Monarch butterflies fly thousands of miles every fall to spend winter in which country?",
+        "a": "Mexico"
+       },
+       {
+        "value": 2000,
+        "q": "What causes Earth to have seasons?",
+        "a": "The tilt of Earth's axis (not distance from the sun)"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "final": {
+   "category": "Thanksgiving's Champion",
+   "q": "Sarah Josepha Hale was a writer, activist & editor. She spent 17 years writing letters to presidents until Lincoln made Thanksgiving national. She's also credited with writing which famous nursery rhyme?",
+   "a": "“Mary Had a Little Lamb”"
+  }
+ },
+ "telluride-christmas-2026": {
+  "title": "Telluride Christmas Trivia",
+  "subtitle": "Christmas 2026",
+  "theme": "christmas",
+  "order": 2,
+  "rounds": [
+   {
+    "name": "Round One",
+    "categories": [
+     {
+      "name": "Telluride Basics",
+      "clues": [
+       {
+        "value": 200,
+        "q": "How much does it cost to ride the gondola between Telluride and Mountain Village?",
+        "a": "Nothing — it's free! (the first and only free public gondola of its kind in the U.S.)"
+       },
+       {
+        "value": 400,
+        "q": "What was Telluride called before the post office made it change its name in 1887?",
+        "a": "Columbia"
+       },
+       {
+        "value": 600,
+        "q": "What's the name of Colorado's tallest free-falling waterfall, at the end of Telluride's box canyon?",
+        "a": "Bridal Veil Falls (365 ft)"
+       },
+       {
+        "value": 800,
+        "q": "Which nearby 14er is the mountain on Coors cans?",
+        "a": "Wilson Peak"
+       },
+       {
+        "value": 1000,
+        "q": "Telluride is named after compounds of which chemical element, even though there's almost none of it in the area?",
+        "a": "Tellurium (Te)"
+       }
+      ]
+     },
+     {
+      "name": "Christmas Movies",
+      "clues": [
+       {
+        "value": 200,
+        "q": "In “Elf,” what are Buddy's four main food groups?",
+        "a": "Candy, candy canes, candy corns, and syrup"
+       },
+       {
+        "value": 400,
+        "q": "In Home Alone 1, which city is the McCallister family flying to when they leave Kevin behind?",
+        "a": "Paris"
+       },
+       {
+        "value": 600,
+        "q": "In “Christmas Vacation,” what does Clark Griswold get instead of his Christmas bonus?",
+        "a": "A membership in the Jelly of the Month Club"
+       },
+       {
+        "value": 800,
+        "q": "What's the name of George Bailey's guardian angel in “It's a Wonderful Life”?",
+        "a": "Clarence (Odbody)"
+       },
+       {
+        "value": 1000,
+        "q": "What is the name of the L.A. skyscraper where “Die Hard” takes place?",
+        "a": "Nakatomi Plaza"
+       }
+      ]
+     },
+     {
+      "name": "Holiday Hits",
+      "clues": [
+       {
+        "value": 200,
+        "q": "Which British duo had a hit with “Last Christmas” in 1984?",
+        "a": "Wham!"
+       },
+       {
+        "value": 400,
+        "q": "Whose recording of “White Christmas” is the best-selling single of all time?",
+        "a": "Bing Crosby"
+       },
+       {
+        "value": 600,
+        "q": "Brenda Lee was how old when she recorded “Rockin' Around the Christmas Tree”? (closest wins)",
+        "a": "13"
+       },
+       {
+        "value": 800,
+        "q": "“Mele Kalikimaka” means Merry Christmas in what language?",
+        "a": "Hawaiian"
+       },
+       {
+        "value": 1000,
+        "q": "In December 1965, two astronauts aboard Gemini 6 played the first song ever performed in space. What was it?",
+        "a": "“Jingle Bells” (on a harmonica and sleigh bells)"
+       }
+      ]
+     },
+     {
+      "name": "Christmas Around the World",
+      "clues": [
+       {
+        "value": 200,
+        "q": "In Japan, which American fast-food chain is a hugely popular Christmas dinner?",
+        "a": "KFC"
+       },
+       {
+        "value": 400,
+        "q": "In Italy, which kindly witch delivers gifts to children on the eve of Epiphany?",
+        "a": "La Befana"
+       },
+       {
+        "value": 600,
+        "q": "What's the name of the horned, half-goat creature who punishes naughty kids in Alpine folklore?",
+        "a": "Krampus"
+       },
+       {
+        "value": 800,
+        "q": "The Philippines has the world's longest Christmas season. In what month do the decorations and carols start?",
+        "a": "September (the start of the “Ber months”)"
+       },
+       {
+        "value": 1000,
+        "q": "Every year since 1947, which country has sent London the Christmas tree that stands in Trafalgar Square?",
+        "a": "Norway"
+       }
+      ]
+     },
+     {
+      "name": "Ski Bum 101",
+      "clues": [
+       {
+        "value": 200,
+        "q": "On a U.S. trail map, what symbol marks the hardest standard runs?",
+        "a": "A black diamond ◆"
+       },
+       {
+        "value": 400,
+        "q": "“Après-ski” comes from French. What does it literally mean?",
+        "a": "After skiing"
+       },
+       {
+        "value": 600,
+        "q": "What do skiers call a sunny, cloudless day right after a big snowfall?",
+        "a": "A bluebird day"
+       },
+       {
+        "value": 800,
+        "q": "The world's first chairlift opened in 1936 at which resort?",
+        "a": "Sun Valley, Idaho"
+       },
+       {
+        "value": 1000,
+        "q": "That first chairlift was adapted from a system built to load what type of cargo onto ships?",
+        "a": "Bananas"
+       }
+      ]
+     },
+     {
+      "name": "Holiday Spirits",
+      "clues": [
+       {
+        "value": 200,
+        "q": "What's the German name for the hot mulled wine served at Christmas markets?",
+        "a": "Glühwein"
+       },
+       {
+        "value": 400,
+        "q": "What's the name of Puerto Rico's creamy coconut-and-rum Christmas drink?",
+        "a": "Coquito"
+       },
+       {
+        "value": 600,
+        "q": "Besides sugar, what are the three ingredients in a classic Irish coffee?",
+        "a": "Irish whiskey, hot coffee, and cream"
+       },
+       {
+        "value": 800,
+        "q": "Wassail, the drink carolers toasted with, is traditionally made from what fruit?",
+        "a": "Apples (hot cider)"
+       },
+       {
+        "value": 1000,
+        "q": "In “Christmas Vacation,” Clark and Cousin Eddie drink eggnog out of mugs shaped like what animal?",
+        "a": "A moose"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Double Round",
+    "categories": [
+     {
+      "name": "Telluride Deep Cuts",
+      "clues": [
+       {
+        "value": 400,
+        "q": "The Telluride Film Festival is held every year over which holiday weekend?",
+        "a": "Labor Day weekend"
+       },
+       {
+        "value": 800,
+        "q": "Which famous outlaw pulled off his first bank robbery in Telluride in 1889?",
+        "a": "Butch Cassidy (the San Miguel Valley Bank)"
+       },
+       {
+        "value": 1200,
+        "q": "At about 9,070 feet, Telluride's airport holds what record?",
+        "a": "Highest commercial airport in the U.S. (Not accepted without \"Commercial\") "
+       },
+       {
+        "value": 1600,
+        "q": "What's the name of Telluride's sidewalk spot, around since 1975, where locals leave and take things for free?",
+        "a": "The Free Box"
+       },
+       {
+        "value": 2000,
+        "q": "Which tongue-in-cheek summer Telluride festival has the official motto “Leave Me Alone”?",
+        "a": "The Nothing Festival"
+       }
+      ]
+     },
+     {
+      "name": "Rocky Mountain High",
+      "clues": [
+       {
+        "value": 400,
+        "q": "What's the tallest mountain in Colorado?",
+        "a": "Mount Elbert (14,400)"
+       },
+       {
+        "value": 800,
+        "q": "Which Stephen King novel was inspired by his stay at the Stanley Hotel in Estes Park?",
+        "a": "The Shining"
+       },
+       {
+        "value": 1200,
+        "q": "The stretch of U.S. 550 between Ouray and Silverton has what nickname?",
+        "a": "The Million Dollar Highway"
+       },
+       {
+        "value": 1600,
+        "q": "Which 2015 Quentin Tarantino western was filmed in the snow near Telluride?",
+        "a": "The Hateful Eight"
+       },
+       {
+        "value": 2000,
+        "q": "Which US city won the 1976 Winter Olympics, then gave them up after voters refused to pay for them?",
+        "a": "Denver"
+       }
+      ]
+     },
+     {
+      "name": "Christmas Movie Deep Cuts",
+      "clues": [
+       {
+        "value": 400,
+        "q": "In “A Christmas Story,” what does Ralphie want more than anything?",
+        "a": "A Red Ryder BB gun"
+       },
+       {
+        "value": 800,
+        "q": "What job does Hugh Grant's character have in “Love Actually”?",
+        "a": "Prime Minister of the U.K."
+       },
+       {
+        "value": 1200,
+        "q": "Name just ONE of the three rules for taking care of a mogwai in “Gremlins.”",
+        "a": "No bright light, no water, and never feed it after midnight"
+       },
+       {
+        "value": 1600,
+        "q": "In “Jingle All the Way,” which action figure is Arnold Schwarzenegger desperate to find?",
+        "a": "Turbo-Man"
+       },
+       {
+        "value": 2000,
+        "q": "In “The Polar Express,” what does the boy choose as the first gift of Christmas?",
+        "a": "A bell from Santa's sleigh"
+       }
+      ]
+     },
+     {
+      "name": "Santa Lore",
+      "clues": [
+       {
+        "value": 400,
+        "q": "The real Saint Nicholas was a bishop in Myra, in what is now which country?",
+        "a": "Turkey"
+       },
+       {
+        "value": 800,
+        "q": "Which soft-drink company's ads, starting in 1931, helped lock in the image of a jolly Santa in a red suit?",
+        "a": "Coca-Cola"
+       },
+       {
+        "value": 1200,
+        "q": "Which U.S.–Canadian military command tracks Santa's flight every Christmas Eve?",
+        "a": "NORAD"
+       },
+       {
+        "value": 1600,
+        "q": "Two of Santa's reindeer were first named Dunder and Blixem, Dutch for thunder and lightning. What are they called today?",
+        "a": "Donner and Blitzen"
+       },
+       {
+        "value": 2000,
+        "q": "Kids in much of Europe find treats in their shoes on the Feast of St. Nicholas. What's the date?",
+        "a": "December 6 (St. Nicholas Day)"
+       }
+      ]
+     },
+     {
+      "name": "Christmas by the Numbers",
+      "clues": [
+       {
+        "value": 400,
+        "q": "The “X” in “Xmas” stands for which Greek letter?",
+        "a": "Chi (the first letter of “Christ” in Greek)"
+       },
+       {
+        "value": 800,
+        "q": "In what decade did Christmas become a U.S. federal holiday?",
+        "a": "The 1870s (1870)"
+       },
+       {
+        "value": 1200,
+        "q": "If you add up every gift from all twelve verses of “The Twelve Days of Christmas,” how many are there?",
+        "a": "364 (78 is if you only count them once! But I'll take this too) "
+       },
+       {
+        "value": 1600,
+        "q": "Which state was the first to make Christmas a legal holiday, in 1836?",
+        "a": "Alabama"
+       },
+       {
+        "value": 2000,
+        "q": "Which state was the last to recognize Christmas as a holiday, when it joined the Union in 1907? \n\nIt is also considered by many to be the most superior state? Those who have visited have commented on the immense beauty, as well as it's residents have also been bestowed \"the most beautiful collective people in the world\". ",
+        "a": "Oklahoma"
+       }
+      ]
+     },
+     {
+      "name": "Winter Games",
+      "clues": [
+       {
+        "value": 400,
+        "q": "Which skier, raised in Vail, holds the record for the most World Cup race wins ever?",
+        "a": "Mikaela Shiffrin"
+       },
+       {
+        "value": 800,
+        "q": "The 1993 movie “Cool Runnings” is about which country's bobsled team?",
+        "a": "Jamaica"
+       },
+       {
+        "value": 1200,
+        "q": "Which Winter Olympic sport is nicknamed “chess on ice”?",
+        "a": "Curling"
+       },
+       {
+        "value": 1600,
+        "q": "Which snowboarder, nicknamed “The Flying Tomato,” won three Olympic halfpipe golds?",
+        "a": "Shaun White"
+       },
+       {
+        "value": 2000,
+        "q": "Which country has won the most Winter Olympic medals of all time?",
+        "a": "Norway"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "final": {
+   "category": "Telluride Firsts",
+   "q": "In 1891, a hydro plant near Telluride became the world's first to generate and send alternating current (AC) for industrial use. Whose AC system did it run on?",
+   "a": "Nikola Tesla (Westinghouse built the generator using Tesla's AC patents)"
+  }
+ },
+ "degenerates-2026": {
+  "title": "Degenerates Trivia",
+  "subtitle": "Christmas 2026 — After Dark",
+  "theme": "geekbar",
+  "order": 3,
+  "rounds": [
+   {
+    "name": "Round One",
+    "categories": [
+     {
+      "name": "Gas Station Gourmet",
+      "clues": [
+       {
+        "value": 200,
+        "q": "Zyn bros have a cozy nickname for their pouches that sounds like bedding. What is it?",
+        "a": "Lip pillows"
+       },
+       {
+        "value": 400,
+        "q": "What do you call the mystery vape at a party that nobody owns but everyone hits?",
+        "a": "The community vape"
+       },
+       {
+        "value": 600,
+        "q": "Which animal is on the “enhancement” pills sold right next to the gas station register?",
+        "a": "A rhino"
+       },
+       {
+        "value": 800,
+        "q": "A Geek Bar Pulse is rated for up to how many puffs in regular mode? (Closest wins)",
+        "a": "15,000 (7,500 in Pulse Mode)"
+       },
+       {
+        "value": 1000,
+        "q": "Zyn's maker got its start in Sweden selling which old-school lip pouch?",
+        "a": "Snus"
+       }
+      ]
+     },
+     {
+      "name": "Bottoms Up",
+      "clues": [
+       {
+        "value": 200,
+        "q": "Fill in the blank: \n“Ain't no laws when you're drinking ___.” ",
+        "a": "Claws (White Claw)"
+       },
+       {
+        "value": 400,
+        "q": "I'm looking for 2 answers here: \nIn beer pong, what do you call it when A) you ask to rearrange the remaining cups? and B) when there are only 2 cups remaining? ",
+        "a": "A re-rack & Gentlemen's"
+       },
+       {
+        "value": 600,
+        "q": "What's the name of the shot where you chase Jameson with pickle juice?",
+        "a": "A pickleback"
+       },
+       {
+        "value": 800,
+        "q": "What does the college party drink “BORG” stand for?",
+        "a": "Blackout Rage Gallon"
+       },
+       {
+        "value": 1000,
+        "q": "Before the FDA forced a recipe change in 2010, what was Four Loko's infamous nickname?",
+        "a": "“Blackout in a can”"
+       }
+      ]
+     },
+     {
+      "name": "Rave Culture",
+      "clues": [
+       {
+        "value": 200,
+        "q": "What do ravers call the crushing sadness that hits the week after a big festival?",
+        "a": "Post-festival depression (PFD)"
+       },
+       {
+        "value": 400,
+        "q": "Why do some ravers walk around sucking on baby pacifiers?",
+        "a": "To stop their jaw from clenching (thanks, molly)"
+       },
+       {
+        "value": 600,
+        "q": "Lost Lands, the dinosaur-themed bass festival in Ohio, is hosted by which DJ?",
+        "a": "Excision"
+       },
+       {
+        "value": 800,
+        "q": "Which DJ is famous for smashing sheet cakes into fans' faces mid-set?",
+        "a": "Steve Aoki"
+       },
+       {
+        "value": 1000,
+        "q": "The rave dance where you slide your feet back and forth super fast is named after which city?",
+        "a": "Melbourne (the Melbourne Shuffle)"
+       }
+      ]
+     },
+     {
+      "name": "Gen Z Translator",
+      "clues": [
+       {
+        "value": 200,
+        "q": "If your Gen Z niece calls Grandpa “unc,” what is she saying about him?",
+        "a": "He's old and out of touch"
+       },
+       {
+        "value": 400,
+        "q": "Someone posts a pic from Bottled Blonde and the comments say “she ate.” What does that mean?",
+        "a": "She looked amazing / killed it"
+       },
+       {
+        "value": 600,
+        "q": "A Gen Z kid looks at your dad and says, “He's chopped.” Should Dad be flattered?",
+        "a": "No. It means he's ugly"
+       },
+       {
+        "value": 800,
+        "q": "If your buddy won't stop “glazing” his favorite QB, what is he doing?",
+        "a": "Over-the-top praising / hyping him up (Marc & Rodgers or Ryan & Brees) "
+       },
+       {
+        "value": 1000,
+        "q": "According to Gen Z, if you trip in front of your crush, what do you lose?",
+        "a": "Aura (aura points)"
+       }
+      ]
+     },
+     {
+      "name": "TikTok Hall of Fame",
+      "clues": [
+       {
+        "value": 200,
+        "q": "In 2020, a guy skateboarding with a jug of Ocean Spray went viral lip-syncing which Fleetwood Mac song?",
+        "a": "“Dreams”"
+       },
+       {
+        "value": 400,
+        "q": "In 2023's Grimace Shake trend, what happened to people after they drank the purple McDonald's shake?",
+        "a": "They pretended to die (fake horror-movie death scenes)"
+       },
+       {
+        "value": 600,
+        "q": "What's in a “dirty Dr Pepper”?",
+        "a": "Dr Pepper with coconut cream and lime"
+       },
+       {
+        "value": 800,
+        "q": "Finish the Corn Kid: “It's corn! A big lump with knobs. It has the ___.”",
+        "a": "Juice"
+       },
+       {
+        "value": 1000,
+        "q": "Looksmaxxers on TikTok are “bone smashing” to get a sharper jaw. What are they doing?",
+        "a": "Tapping your own face with a hammer"
+       }
+      ]
+     },
+     {
+      "name": "Bar Games",
+      "clues": [
+       {
+        "value": 200,
+        "q": "In darts, how many points is the outer bull worth?",
+        "a": "25"
+       },
+       {
+        "value": 400,
+        "q": "What's the highest score you can get with three darts?",
+        "a": "180 (three triple 20s)"
+       },
+       {
+        "value": 600,
+        "q": "In 8-ball, which numbered balls are the solids?",
+        "a": "1 through 7"
+       },
+       {
+        "value": 800,
+        "q": "In cornhole, what's it called when all four of your bags go in the hole in one round?",
+        "a": "A four-bagger"
+       },
+       {
+        "value": 1000,
+        "q": "In Cutthroat, what's the penalty if you scratch?",
+        "a": "Each opponent gets one of their sunk balls put back on the table. "
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Double Round",
+    "categories": [
+     {
+      "name": "Frat Row",
+      "clues": [
+       {
+        "value": 400,
+        "q": "What are you doing when you \"slap the bag\"?",
+        "a": "Slapping a bag of Franzia and drinking it"
+       },
+       {
+        "value": 800,
+        "q": "You're on a trip, and you unexpectedly find yourself face to face with a Smirnoff Ice. What just happened, and what happens next?",
+        "a": "You got iced. You have to get on 1 knee and chug it"
+       },
+       {
+        "value": 1200,
+        "q": "Two parter: \nA) What's a “wizard staff”? \nB) How do you become a Grand Wizard? ",
+        "a": "A) Empty beer cans taped end to end, one for every beer you finish\nB) You have to really dislike black people "
+       },
+       {
+        "value": 1600,
+        "q": "What is Power Hour and what do you do?",
+        "a": "60 songs, 60 minutes - take a drink every minute on the song change"
+       },
+       {
+        "value": 2000,
+        "q": "Walk us through Dizzy Bat. What do you do with the bat? (four steps) ",
+        "a": "1) Pour a full beer inside a plastic bat\n2) Funnel/skull the beer\n3) Put the bat on your forehead & spin around 10 times\n4) Take a pitch and try to make it to first"
+       }
+      ]
+     },
+     {
+      "name": "Festival Season",
+      "clues": [
+       {
+        "value": 400,
+        "q": "What's the name of the invite-only, celeb-packed Coachella after-party?",
+        "a": "Neon Carnival"
+       },
+       {
+        "value": 800,
+        "q": "Which “luxury” festival in the Bahamas sent its founder to federal prison for fraud?",
+        "a": "Fyre Festival"
+       },
+       {
+        "value": 1200,
+        "q": "What's the name of the temporary city that Burning Man builds in the Nevada desert?",
+        "a": "Black Rock City"
+       },
+       {
+        "value": 1600,
+        "q": "Tomorrowland doesn't take cash or cards. What's the name of the festival's own made-up currency?",
+        "a": "Pearls"
+       },
+       {
+        "value": 2000,
+        "q": "EDC's parent company, Insomniac, uses what animal as its mascot?",
+        "a": "An owl"
+       }
+      ]
+     },
+     {
+      "name": "Internet Lore",
+      "clues": [
+       {
+        "value": 400,
+        "q": "What's a “sneaky link”?",
+        "a": "A secret hookup"
+       },
+       {
+        "value": 800,
+        "q": "In 2024, guys bragged about “rawdogging” flights. What were they actually doing?",
+        "a": "Sitting through the whole flight with no phone, movie, music or snacks"
+       },
+       {
+        "value": 1200,
+        "q": "What's the Hawk Tuah girl's real name?",
+        "a": "Haliey Welch"
+       },
+       {
+        "value": 1600,
+        "q": "When feds raided Diddy's homes in 2024, prosecutors said they found over 1,000 bottles of what?",
+        "a": "Baby oil"
+       },
+       {
+        "value": 2000,
+        "q": "In 2023, streamer Kai Cenat caused a full-blown riot in NYC's Union Square by promising to give away what?",
+        "a": "PlayStation 5s (free PS5s)"
+       }
+      ]
+     },
+     {
+      "name": "Swipe Right",
+      "clues": [
+       {
+        "value": 400,
+        "q": "It's 2:07am and he texts “wyd.” What is this?",
+        "a": "A booty call"
+       },
+       {
+        "value": 800,
+        "q": "He's sending flowers, saying “I love you” and planning your wedding on date two. What's this called?",
+        "a": "Love bombing"
+       },
+       {
+        "value": 1200,
+        "q": "What's “breadcrumbing”?",
+        "a": "Sending just enough flirty texts to keep someone around without ever committing"
+       },
+       {
+        "value": 1600,
+        "q": "Ghosting is when someone disappears. What's it called when the ghoster suddenly comes back months later?",
+        "a": "Zombieing"
+       },
+       {
+        "value": 2000,
+        "q": "They stopped texting you weeks ago but still watch every one of your stories. What's that called?",
+        "a": "Orbiting"
+       }
+      ]
+     },
+     {
+      "name": "Scottsdale After Dark",
+      "clues": [
+       {
+        "value": 400,
+        "q": "Which Old Town club is a pizza-and-beer-garden by day and ground zero for bachelorettes and bottle service at night?",
+        "a": "Bottled Blonde"
+       },
+       {
+        "value": 800,
+        "q": "Which Old Town club sounds like a prison uprising and is a go-to for bachelor and bachelorette parties?",
+        "a": "Riot House"
+       },
+       {
+        "value": 1200,
+        "q": "Scottsdale bachelorettes can rent “handsome bartenders” to pour drinks and host their pool party. What are these guys called?",
+        "a": "The Cabana Boys"
+       },
+       {
+        "value": 1600,
+        "q": "Which Old Town country bar, the rowdier sister of Not My First Rodeo, has a mechanical bull?",
+        "a": "Copy Cat Saloon"
+       },
+       {
+        "value": 2000,
+        "q": "What's the name of the Phoenix Open's giant party tent with live music every night?",
+        "a": "The Bird's Nest"
+       }
+      ]
+     },
+     {
+      "name": "The Morning After",
+      "clues": [
+       {
+        "value": 400,
+        "q": "You wake up after a big night convinced everyone hates you and you ruined your life. What's that called?",
+        "a": "Hangxiety"
+       },
+       {
+        "value": 800,
+        "q": "What's the phrase for leaving someone's place early the morning after a one-night stand, before they wake up?\n\nHint: It's not an Irish exit.",
+        "a": "Not staying for breakfast"
+       },
+       {
+        "value": 1200,
+        "q": "TikTok rebranded the “walk of shame” to something more confident. What is it?",
+        "a": "The stride of pride"
+       },
+       {
+        "value": 1600,
+        "q": "Finish the rule you ignored last night: “Beer before liquor…”",
+        "a": "“…never been sicker”"
+       },
+       {
+        "value": 2000,
+        "q": "The Plan B box says to take it as soon as possible, within how many hours? (Closest wins)",
+        "a": "72 hours"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "final": {
+   "category": "Shots Fired",
+   "q": "The Jägermeister label shows a stag. What's glowing between its antlers?",
+   "a": "A cross"
+  }
+ }
+}
